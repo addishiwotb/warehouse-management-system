@@ -1,4 +1,3 @@
-# warehouse-management-system
 # 🏭 Warehouse Management System (MySQL)
 
 ![MySQL](https://img.shields.io/badge/Database-MySQL-blue)
@@ -167,6 +166,4 @@ This project strengthened my understanding of:
 Addishiwot Berhanu 
 data & Business Intelligence analyst | AI Automation Specialist passionate about building data driven solutions using SQL, Power BI, Excel, and AI technologies.
 
----
 
-⭐ If you found this project interesting, feel free to star the repository.
