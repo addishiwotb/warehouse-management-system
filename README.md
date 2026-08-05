@@ -50,7 +50,8 @@ The database contains the following tables:
 
 ## 🏗️ Entity Relationship Diagram
 
-![ER Diagram](ER_Diagram/Warehouse_ER_Diagram.png)
+![ER Diagram]<img width="1536" height="1024" alt="er diagram" src="https://github.com/user-attachments/assets/123d9dd9-e9a1-477b-b5cd-808bdfd02c06" />
+
 
 ---
 
@@ -58,15 +59,23 @@ The database contains the following tables:
 
 ### Database Tables
 
-![Tables](Screenshots/database_tables.png)
+![Tables] <img width="1909" height="958" alt="image" src="https://github.com/user-attachments/assets/3bcab3f6-003a-443e-9c63-072fbc9b3160" />
+
 
 ### SQL Queries
 
-![Queries](Screenshots/sql_queries.png)
+![Queries] <img width="1161" height="529" alt="image" src="https://github.com/user-attachments/assets/2fb51ca7-e825-48f9-9604-6f6ed4cd7519" />
+
+<img width="1123" height="507" alt="image" src="https://github.com/user-attachments/assets/eb567c47-92ef-47a0-a14b-13b6bb82b0cf" />
+<img width="1111" height="525" alt="image" src="https://github.com/user-attachments/assets/5a633798-6610-47b6-9347-dfe0548a3ec9" />
+<img width="1144" height="496" alt="image" src="https://github.com/user-attachments/assets/30f80f7c-fb33-4e55-95fd-cf90fa69acd1" />
+
+
 
 ### MySQL Workbench
 
-![Workbench](Screenshots/mysql_workbench.png)
+![Workbench]<img width="1900" height="1002" alt="image" src="https://github.com/user-attachments/assets/1a121398-c2bf-4ce8-82b8-2867898be711" />
+
 
 ---
 
