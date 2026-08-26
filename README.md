@@ -1,4 +1,4 @@
-# 🏭 Warehouse Management System (MySQL)
+#  Warehouse Management System (MySQL)
 
 ![MySQL](https://img.shields.io/badge/Database-MySQL-blue)
 ![SQL](https://img.shields.io/badge/Language-SQL-orange)
@@ -12,7 +12,7 @@ The project demonstrates database design principles including normalization, pri
 
 ---
 
-## 🚀 Features
+##  Features
 
 - Product Management
 - Category Management
@@ -28,7 +28,7 @@ The project demonstrates database design principles including normalization, pri
 
 ---
 
-## 🗂️ Database Structure
+##  Database Structure
 
 The database contains the following tables:
 
@@ -47,7 +47,7 @@ The database contains the following tables:
 
 ---
 
-## 🏗️ Entity Relationship Diagram
+## Entity Relationship Diagram
 
 ![ER Diagram]<img width="1536" height="1024" alt="er diagram" src="https://github.com/user-attachments/assets/123d9dd9-e9a1-477b-b5cd-808bdfd02c06" />
 
@@ -78,7 +78,7 @@ The database contains the following tables:
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - MySQL
 - MySQL Workbench
@@ -87,7 +87,7 @@ The database contains the following tables:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 Warehouse-Management-System/
 │
 ├── Database/
@@ -114,7 +114,7 @@ Warehouse-Management-System/
 
 ---
 
-## 📊 Example SQL Queries
+##  Example SQL Queries
 
 ### Products that need restocking
 SELECT *
@@ -145,7 +145,7 @@ LIMIT 5;
 
 ---
 
-## 🎯 Learning Outcomes
+##  Learning Outcomes
 
 This project strengthened my understanding of:
 
@@ -161,7 +161,7 @@ This project strengthened my understanding of:
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 Addishiwot Berhanu 
 data & Business Intelligence analyst | AI Automation Specialist passionate about building data driven solutions using SQL, Power BI, Excel, and AI technologies.
